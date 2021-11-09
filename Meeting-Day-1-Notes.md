@@ -1,33 +1,49 @@
-### Alan
-Created a repository for EX Salesforce Training
-Created a new branch for my portion of the meeting notes
+## Alan
+### Accomplished
+* Created a repository for EX Salesforce Training
+* Created a new branch for my portion of the meeting notes
+### Roadblocks
+* No roadblocks encountered
+### Future Plans
+* Merge meeting notes branch to main and resolve potential conflicts
 
-No roadblocks encountered
+## Bao
+### Accomplished
+* Created an individual branch on github. 
+### Roadblocks
+* Did need minor assistance in creating the branch.
+### Future Plans
+* Plans on finishing the badge on trailhead.
 
-Todo: Merge meeting notes branch to main and resolve potential conflicts
+## Christopher
+### Accomplished
+* Created an individual branch on github. 
+### Roadblocks
+* Did not have any roadblocks thus far.
+### Future Plans
+* Plans on assisting group finish creating individual branches.
+
+## Matthew
+### Accomplished
+* Created an individual branch on github. Pushed individual notes.
+### Roadblocks
+* No major roadblocks thus far.
+### Future Plans
+* Plans on continuing badge work on trailhead.
 
 
+## Ryan
+### Accomplished
+* Set up github, completed their badge. 
+### Roadblocks
+* Had minor issues with Gitbash.
+### Future Plans
+* Plans on studying and reviewing gitbash commands and finishing more badges.
 
-### Bao
-Created an individual branch on github. 
-Did need minor assistance in creating the branch.
-Plans on finishing the badge on trailhead.
-
-### Christopher
-Created an individual branch on github. 
-Did not have any roadblocks thus far.
-Plans on assisting group finish creating individual branches.
-
-### Matthew
-Created an individual branch on github. Pushed individual notes.
-Plans on continuing badge work on trailhead.
-
-
-### Ryan
-Set up github, completed their badge. 
-Had minor issues with Gitbash.
-Plans on studying and reviewing gitbash commands and finishing more badges.
-
-### Yao 
-Created GitHub account
-Did not create a branch
+## Yao 
+### Accomplished
+* Created GitHub account
+### Roadblocks
+* Did not create a branch, had issues with gitbash.
+### Future Plans
+* Plans to finish branch creation and to finish trailhead badge.
