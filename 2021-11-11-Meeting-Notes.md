@@ -1,39 +1,39 @@
-##Alan
-###Accomplishments
+## Alan
+### Accomplishments
 Wireframing for Project0, JS, CSS
-###Roadblocks
+### Roadblocks
 Used PPT for wireframing, would like to learn collaboration tool for wireframing, like Figma or Google Draw
-###Todo
+### Future Plans
 JS
 
-##Bao
-###Accomplishments
+## Bao
+### Accomplishments
 Trailmix for LWC
-###Roadblocks
+### Roadblocks
 None
-###Todo
+### Future Plans
 JS
 
-##Yao
-###Accomplishments
+## Yao
+### Accomplishments
 JS
-###Roadblocks
+### Roadblocks
 Missed a section, but overcame this by going to Revature Pro to recover missed material.
-###Future Plans
+### Future Plans
 JS
 
-##Matthew
-###Accomplishments
+## Matthew
+### Accomplishments
 Wireframe, Completed a badge for LWC, JS
-###Roadblocks
+### Roadblocks
 None
-###Future Plans
+### Future Plans
 JS
 
-##Chris
-###Accomplishments
+## Chris
+### Accomplishments
 JS, Figma Wireframe
-###Roadblocks
+### Roadblocks
 None
-###Future Plans
+### Future Plans
 JS, Quiz
