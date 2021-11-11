@@ -32,8 +32,8 @@ JS
 
 ## Chris
 ### Accomplishments
-JS, Figma Wireframe
+CSS, JS, Figma Wireframe
 ### Roadblocks
 None
 ### Future Plans
-JS, Quiz
+JS, Quiz, LWC Badge
