@@ -1,10 +1,10 @@
 ## Alan
 ### Accomplishments
-
+Researched on Deployment Topics
 ### Roadblocks
-
+No roadblocks of note
 ### Future Plans
-
+Group presentation slides compilation.
 
 ## Bao
 ### Accomplishments
