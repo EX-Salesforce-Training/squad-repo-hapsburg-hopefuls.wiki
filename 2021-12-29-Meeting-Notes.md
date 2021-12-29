@@ -40,8 +40,9 @@
 
 ## Yao
 ### Accomplishments
-
+* Did Trailheads on Aura
+* Took practice test.
 ### Roadblocks
 
 ### Future Plans
-
+* Project 2 work
